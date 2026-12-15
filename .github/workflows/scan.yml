@@ -29,4 +29,4 @@ jobs:
         env:
           TARGET_TEMPLATES: ${{ secrets.TARGET_TEMPLATES }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python main.py
+        run: python -u main.py
