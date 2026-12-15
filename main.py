@@ -19,7 +19,7 @@ HEADERS = {
 }
 
 # Current builds are around 1845-19xx; 1800..2300 provides plenty of headroom without wasting CI minutes
-VER_RANGE = range(1800, 2301)
+VER_RANGE = range(1800, 2201)
 PATCH_RANGE = range(1, 21)
 MAX_WORKERS = 32
 REQUEST_TIMEOUT = 4.0
